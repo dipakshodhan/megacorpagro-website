@@ -1,0 +1,45 @@
+---
+import { site, products } from '../data/site';
+interface Props { product?: string; heading?: string }
+const { product = '', heading = 'Contact detail' } = Astro.props;
+---
+<section class="contact" id="quote">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <h2>{heading}</h2>
+        <p class="lead">Dreaming of a lush garden? Have a query about our products? Want to share your gardening story? We’re all ears at Megacorp Agro. Your aspirations and needs fuel our dedication to nature and gardening.</p>
+        <ul class="contact-list">
+          <li><span>Office</span><a href={site.mapLink} target="_blank" rel="noopener">{site.address}, P.O. Box No. {site.poBox}</a></li>
+          <li><span>Phone</span><a href={site.phoneHref}>{site.phone}</a></li>
+          <li><span>Email</span><a href={`mailto:${site.email}`}>{site.email}</a></li>
+          {site.whatsapp && <li><span>WhatsApp</span><a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">Chat with us</a></li>}
+        </ul>
+      </div>
+      <!-- shortcut: FormSubmit.co emails submissions to the inbox with no account; switch to Web3Forms/Formspree if you want a dashboard or spam filtering. -->
+      <form class="form" action={`https://formsubmit.co/${site.email}`} method="POST">
+        <h3>Send us a message</h3>
+        <input type="hidden" name="_subject" value="New enquiry from megacorpagro.com" />
+        <input type="hidden" name="_next" value={`${site.url}/thank-you/`} />
+        <input type="hidden" name="_template" value="table" />
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="row">
+          <label>Your name<input name="name" required autocomplete="name" /></label>
+          <label>Your email<input name="email" type="email" required autocomplete="email" /></label>
+        </div>
+        <div class="row">
+          <label><span>Phone <small>(optional)</small></span><input name="phone" type="tel" autocomplete="tel" /></label>
+          <label>Product
+            <select name="product">
+              <option value="">General enquiry</option>
+              {products.map((p) => <option selected={p.name === product}>{p.name}</option>)}
+            </select>
+          </label>
+        </div>
+        <label>Your message<textarea name="message" rows="5" required placeholder="Quantities, pack sizes, delivery location…"></textarea></label>
+        <div><button class="btn" type="submit">Send message</button></div>
+      </form>
+    </div>
+    <iframe class="map" title="Megacorp Agro office on Google Maps" src={site.mapEmbed} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>

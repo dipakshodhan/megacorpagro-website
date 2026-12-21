@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://megacorpagro.com/sitemap-index.xml

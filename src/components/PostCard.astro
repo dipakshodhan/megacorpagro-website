@@ -1,0 +1,13 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props { post: CollectionEntry<'blog'> }
+const { post } = Astro.props;
+const minutes = Math.max(1, Math.round((post.body ?? '').split(/\s+/).length / 220));
+---
+<li class="post-card" data-cats={post.data.categories.join('|')}>
+  <a href={`/blog/${post.id}/`}>
+    <img src={post.data.image} alt="" width="1280" height="720" loading="lazy" />
+    <p class="meta">{post.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}, {minutes} min read</p>
+    <h3>{post.data.title}</h3>
+  </a>
+</li>

@@ -1,0 +1,7 @@
+# Used when hosted on Hostinger/Apache: permanent (301) redirects from the old WordPress addresses.
+RewriteEngine On
+RewriteRule ^index\.php/\d{4}/\d{2}/\d{2}/([^/]+)/?$ /blog/$1/ [R=301,L]
+RewriteRule ^index\.php/(category|author)/.*$ /blog/ [R=301,L]
+RewriteRule ^index\.php/\d{4}/\d{2}/?$ /blog/ [R=301,L]
+RewriteRule ^index\.php/(.+)$ /$1 [R=301,L]
+ErrorDocument 404 /404.html

@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Contact from '../components/Contact.astro';
+import ProductRows from '../components/ProductRows.astro';
+---
+<Base title="Our products" description="Solvika Peat Moss from Lithuania, Terreau Substrat potting soil and Low EC Coco Peat, supplied in Dubai and across the UAE by Megacorp Agro.">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="/">Home</a> / Our products</p>
+      <h1>These are our products</h1>
+      <p>Growing media for professional growers, landscape companies, farmers, soil producers and home gardeners.</p>
+    </div>
+  </header>
+  <section class="peat-band">
+    <div class="wrap"><ProductRows full /></div>
+  </section>
+  <Contact />
+</Base>

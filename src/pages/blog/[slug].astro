@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import Contact from '../../components/Contact.astro';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { site } from '../../data/site';
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, posts } }));
+}
+const { post, posts } = Astro.props as { post: CollectionEntry<'blog'>; posts: CollectionEntry<'blog'>[] };
+const { Content } = await render(post);
+const d = post.data;
+const shared = (p: CollectionEntry<'blog'>) => p.data.categories.filter((c) => d.categories.includes(c)).length;
+const related = posts
+  .filter((p) => p.id !== post.id)
+  .sort((a, b) => shared(b) - shared(a) || +b.data.date - +a.data.date)
+  .slice(0, 3);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: d.title,
+  description: d.description,
+  image: new URL(d.image, site.url).href,
+  datePublished: d.date.toISOString(),
+  publisher: { '@type': 'Organization', name: site.legalName, logo: { '@type': 'ImageObject', url: `${site.url}/images/logo.png` } },
+};
+---
+<Base title={d.title} description={d.description} image={d.image} type="article" jsonLd={jsonLd}>
+  <header class="page-head" style="padding-bottom:6rem">
+    <div class="wrap prose" style="max-width:900px">
+      <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a></p>
+      <h1 style="font-size:clamp(2rem,4.5vw,3.4rem)">{d.title}</h1>
+      <p>{d.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
+      <ul class="tags">{d.categories.map((c) => <li>{c}</li>)}</ul>
+    </div>
+  </header>
+  <div class="wrap" style="max-width:900px">
+    <img class="article-hero" src={d.image} alt="" width="1280" height="720" />
+  </div>
+  <article class="wrap prose"><Content /></article>
+  <section>
+    <div class="wrap">
+      <h2>Keep reading</h2>
+      <ul class="post-grid">{related.map((p) => <PostCard post={p} />)}</ul>
+    </div>
+  </section>
+  <Contact />
+</Base>
