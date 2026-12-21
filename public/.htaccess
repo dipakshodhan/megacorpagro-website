@@ -1,6 +1,11 @@
 # Used when hosted on Hostinger/Apache: permanent (301) redirects from the old WordPress addresses.
 DirectoryIndex index.html
 RewriteEngine On
+# One address for the site: www and http go to https://megacorpagro.com
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+# The old WordPress sitemap address
+RewriteRule ^(wp-)?sitemap(_index)?\.xml$ /sitemap-index.xml [R=301,L]
 RewriteRule ^index\.php/\d{4}/\d{2}/\d{2}/([^/]+)/?$ /blog/$1/ [R=301,L]
 RewriteRule ^index\.php/(category|author)/.*$ /blog/ [R=301,L]
 RewriteRule ^index\.php/\d{4}/\d{2}/?$ /blog/ [R=301,L]
