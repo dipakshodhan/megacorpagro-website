@@ -1,6 +1,6 @@
 ---
 title: "The Ultimate Guide to Using Peat Moss for Heat-Resistant Gardens in Dubai"
-description: "Dubai’s scorching heat presents unique challenges for gardeners. Fortunately, peat moss offers a solution to thrive in this harsh climate. Provided by…"
+description: "How to use peat moss to build a heat-tolerant garden in Dubai: soil preparation, mixing, mulching and watering through the summer."
 date: "2024-05-06"
 image: "/images/blog/the-ultimate-guide-to-using-peat-moss-for-heat-resistant-gardens-in-dubai-blog-post-images.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

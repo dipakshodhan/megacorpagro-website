@@ -6,7 +6,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = strings[lang].about;
 ---
-<Base lang={lang} title={t.h1} description={t.desc}>
+<Base lang={lang} title={t.h1} metaTitle={t.metaTitle} description={t.desc}>
   <header class="page-head"><div class="wrap"><p class="kicker">{t.kicker}</p><h1>{t.h1}</h1></div></header>
   <section>
     <div class="wrap split top">
@@ -15,7 +15,7 @@ const t = strings[lang].about;
         <h2>{t.h2}</h2>
         {t.body.map((b, i) => <p class={i === 0 ? 'lead' : undefined}>{b}</p>)}
       </div>
-      <img class="sticky-photo" src="/images/greenhouse-path.webp" alt="" width="1280" height="960" />
+      <img class="sticky-photo" src="/images/greenhouse-path.webp" alt={strings[lang].home.heroAlt} width="1280" height="960" />
     </div>
   </section>
   <section class="tight-top">

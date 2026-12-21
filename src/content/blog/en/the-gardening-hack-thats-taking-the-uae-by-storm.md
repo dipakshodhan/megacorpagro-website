@@ -1,6 +1,6 @@
 ---
 title: "The Gardening Hack That’s Taking the UAE by Storm"
-description: "Amid the scorching sun and arid conditions of the UAE, a new wave of gardening innovation is thriving, thanks to three remarkable materials: Coco Peat,…"
+description: "Why UAE gardeners combine coco peat, peat moss and potting soil, and how the mix helps plants cope with heat and dry conditions."
 date: "2024-04-17"
 image: "/images/blog/the-gardening-hack-thats-taking-the-uae-by-storm.webp"
 categories: ["Coco Peat", "Peat Moss", "Potting Soil", "Solvika Peat Moss", "Terreau Substrat"]

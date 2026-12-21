@@ -1,6 +1,6 @@
 ---
 title: "Master the Art of Using Terreau Substrat Potting Soil"
-description: "In the vibrant city of Dubai, where the desert meets dynamic urban landscapes, gardening becomes an art form—a blend of challenge and creativity. Central…"
+description: "How to use Terreau Substrat potting soil in Dubai, from filling pots and planting to watering and feeding, for healthy plants."
 date: "2023-06-28"
 image: "/images/blog/terreaupottingsoilblogimage.webp"
 categories: ["Potting Soil", "Terreau Substrat"]

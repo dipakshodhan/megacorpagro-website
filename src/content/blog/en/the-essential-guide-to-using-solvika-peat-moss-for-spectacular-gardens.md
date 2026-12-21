@@ -1,6 +1,6 @@
 ---
 title: "The Essential Guide to Using Solvika Peat Moss for Spectacular Gardens!"
-description: "In the heart of Dubai’s dynamic landscape, gardeners face unique challenges due to the harsh climate and sandy soil. Fortunately, Solvika Peat Moss…"
+description: "How to use Solvika Peat Moss in Dubai gardens: preparing beds and pots, mixing ratios, watering and ongoing care."
 date: "2024-05-02"
 image: "/images/blog/solvika-peat-moss-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

@@ -1,6 +1,6 @@
 ---
 title: "Peat Moss vs. Compost: Which is Better?"
-description: "Gardening in Dubai comes with its unique challenges. With scorching summers and limited water resources, choosing the right soil amendment can make all…"
+description: "Peat moss or compost for your Dubai garden? How they differ in water retention, nutrients and pH, and when to use each."
 date: "2024-07-25"
 image: "/images/blog/peat-moss-vs.-compost-which-is-better-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

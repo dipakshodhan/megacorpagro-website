@@ -5,7 +5,7 @@ interface Props { lang: Lang; kind: 'thanks' | 'notFound' }
 const { lang, kind } = Astro.props;
 const t = strings[lang][kind];
 ---
-<Base lang={lang} title={t.title} description={t.title}>
+<Base lang={lang} title={t.title} description={t.title} noindex>
   <section>
     <div class="wrap narrow">
       <h1>{t.h1}</h1>

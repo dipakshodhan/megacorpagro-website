@@ -1,6 +1,6 @@
 ---
 title: "Best Substitutes for Peat Moss: Sustainable Choices for UAE Gardens"
-description: "Peat moss is a popular soil amendment, but as awareness grows about its environmental impact, gardeners in the UAE are exploring better options. Peat moss…"
+description: "Peat moss alternatives for UAE gardens: how coco peat, compost and potting soil compare, and when each one is the better choice in Dubai's heat."
 date: "2024-10-16"
 image: "/images/blog/best-substitutes-for-peat-moss-blog-post-image-1.webp"
 categories: ["Coco Peat", "Peat Moss", "Solvika Peat Moss"]

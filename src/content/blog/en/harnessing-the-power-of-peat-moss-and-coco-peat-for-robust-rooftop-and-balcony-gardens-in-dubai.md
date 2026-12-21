@@ -1,6 +1,6 @@
 ---
 title: "Harnessing the Power of Peat Moss and Coco Peat for Robust Rooftop and Balcony Gardens in Dubai"
-description: "In Dubai’s vibrant urban expanse, both rooftop and balcony gardens provide essential green spaces that offer not just beauty but a vital ecological…"
+description: "Growing a rooftop or balcony garden in Dubai with peat moss and coco peat: lighter containers, better water retention and healthier plants."
 date: "2024-05-06"
 image: "/images/blog/rooftop-garden-blog-post-image.webp"
 categories: ["Coco Peat", "Peat Moss", "Potting Soil", "Solvika Peat Moss", "Terreau Substrat"]

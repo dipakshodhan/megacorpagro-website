@@ -1,6 +1,6 @@
 ---
 title: "Perfect Soil for Potted Plants: Peat Moss"
-description: "Growing potted plants in Dubai’s unique climate requires more than just a green thumb. The scorching heat and sandy soil present a challenge, but the…"
+description: "Why peat moss makes a good potting mix for container plants in Dubai's heat, and how to mix it for indoor and outdoor pots."
 date: "2024-08-11"
 image: "/images/blog/perfect-soil-for-potted-plants-peat-moss-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

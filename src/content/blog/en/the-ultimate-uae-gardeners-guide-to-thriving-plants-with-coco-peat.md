@@ -1,6 +1,6 @@
 ---
 title: "The Ultimate UAE Gardener’s Guide to Thriving Plants with Coco Peat!"
-description: "Gardening in the UAE’s arid climate presents unique challenges. However, with the right materials and techniques, you can create a lush, thriving garden.…"
+description: "How to use coco peat in UAE gardens: soaking and preparing blocks, mixing with soil, and watering plants grown in coco peat."
 date: "2024-05-17"
 image: "/images/blog/the-ultimate-uae-gardeners-guide-to-thriving-plants-with-coco-peat-blog-post-image.webp"
 categories: ["Coco Peat"]

@@ -1,6 +1,6 @@
 ---
-title: "What is Potting Soil Comprehensive Guide"
-description: "Gardening in Dubai presents unique challenges due to the extreme heat and sandy soil. But worry not, Megacorp Agro Products LLC is here to help you…"
+title: "What Is Potting Soil? A Complete Guide for Dubai Gardeners"
+description: "What potting soil is, what goes into a good mix, and how to choose and use it for pots and containers in Dubai's climate."
 date: "2024-06-14"
 image: "/images/blog/what-is-potting-soil-comprehensive-guide-blog-post-image.webp"
 categories: ["Potting Soil", "Terreau Substrat"]

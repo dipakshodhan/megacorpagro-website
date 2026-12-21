@@ -1,6 +1,6 @@
 ---
 title: "Transform Your Garden: Promote Plant Growth with Terreau Substrat Potting Soil"
-description: "Discover how Terreau Substrate Holland Potting Soil transforms your garden by promoting plant growth. With our tips, master the art of gardening in the UAE."
+description: "How Terreau Substrat potting soil from Holland promotes plant growth in UAE gardens, with tips for planting, watering and feeding."
 date: "2023-07-03"
 image: "/images/blog/terreaupottingsoilblogimage2.webp"
 categories: ["Potting Soil", "Terreau Substrat"]

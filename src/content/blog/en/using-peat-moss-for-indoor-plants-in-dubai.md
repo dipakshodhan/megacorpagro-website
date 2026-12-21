@@ -1,6 +1,6 @@
 ---
 title: "Using Peat Moss for Indoor Plants in Dubai"
-description: "Indoor gardening in Dubai can be a challenge due to the arid climate. However, using peat moss can make a significant difference in maintaining healthy,…"
+description: "How to use peat moss for indoor plants in Dubai: mixing a potting blend, repotting, and watering in air-conditioned homes."
 date: "2024-07-30"
 image: "/images/blog/using-peat-moss-for-indoor-plants-in-dubai-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

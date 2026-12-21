@@ -14,5 +14,5 @@ export default defineConfig({
   site: 'https://megacorpagro.com',
   trailingSlash: 'always',
   redirects,
-  integrations: [sitemap({ filter: (url) => !url.includes('/index.php/') })],
+  integrations: [sitemap({ filter: (url) => !url.includes('/index.php/') && !url.includes('/thank-you/') })],
 });

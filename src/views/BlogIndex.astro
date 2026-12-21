@@ -8,7 +8,7 @@ const { lang } = Astro.props;
 const t = strings[lang].blog;
 const posts = (await getCollection('blog', (e) => e.id.startsWith(`${lang}/`))).sort((a, b) => +b.data.date - +a.data.date);
 ---
-<Base lang={lang} title={t.h1} description={t.desc}>
+<Base lang={lang} title={t.h1} metaTitle={t.metaTitle} description={t.desc}>
   <header class="page-head"><div class="wrap"><h1>{t.h1}</h1></div></header>
   <section>
     <div class="wrap"><ul class="post-grid">{posts.map((post) => <PostCard post={post} lang={lang} />)}</ul></div>

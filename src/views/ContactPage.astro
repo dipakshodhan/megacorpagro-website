@@ -6,7 +6,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = strings[lang].contact;
 ---
-<Base lang={lang} title={t.h1} description={t.desc}>
+<Base lang={lang} title={t.h1} metaTitle={t.metaTitle} description={t.desc}>
   <header class="page-head"><div class="wrap"><p class="kicker">{t.kicker}</p><h1>{t.h1}</h1></div></header>
   <Contact lang={lang} />
 </Base>
