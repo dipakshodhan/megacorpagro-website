@@ -1,6 +1,6 @@
 ---
 title: "Get The Best Blooms With Terreau Substrat Potting Soil: Here’s How!"
-description: "In the bustling city of Dubai, where urban landscapes dominate, the quest for lush, vibrant gardens thrives in the hearts of many. The secret to achieving…"
+description: "How to get more flowers in Dubai with Terreau Substrat potting soil: preparing pots and beds, planting, watering and feeding."
 date: "2023-07-12"
 image: "/images/blog/getthebestbloomsterreaublogpostimage.webp"
 categories: ["Potting Soil", "Terreau Substrat"]

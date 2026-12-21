@@ -1,6 +1,6 @@
 ---
 title: "Revamp Your Garden with Terreau Substrat Potting Soil!"
-description: "In the bustling city of Dubai, where the sun blazes and the land is arid, creating a verdant garden seems like a dream. But with Terreau Substrat Potting…"
+description: "Refresh tired beds and pots in Dubai with Terreau Substrat potting soil: how to prepare the soil, replant and keep plants thriving."
 date: "2023-06-12"
 image: "/images/blog/vibrantdubaigarden.webp"
 categories: ["Potting Soil", "Terreau Substrat"]

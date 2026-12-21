@@ -29,12 +29,16 @@ export type Product = {
   features: Step[];
   steps: Step[];
   closing?: string;
+  metaTitle: string;
+  metaDesc: string;
 };
 
 export const productsEn: Product[] = [
   {
     slug: 'solvika-peat-moss',
     name: 'Solvika Peat Moss',
+    metaTitle: 'Solvika Peat Moss Supplier in Dubai, UAE',
+    metaDesc: 'Solvika Peat Moss from sphagnum moss: improves soil structure, holds water and supports root growth. Supplied in Dubai and the UAE by Megacorp Agro.',
     image: '/images/solvika-peat-moss.webp',
     imageAlt: 'A bale of Solvika Peat Moss in a greenhouse',
     // Same text as the live home page's Solvika card (it repeats the welcome paragraph there).
@@ -74,6 +78,8 @@ export const productsEn: Product[] = [
   {
     slug: 'terreau-substrat',
     name: 'Terreau Substrat',
+    metaTitle: 'Terreau Substrat Potting Soil in Dubai, UAE',
+    metaDesc: 'Terreau Substrat potting soil made from 100% organic sphagnum peat, balanced for pH, moisture and nutrients. For flowers, herbs and vegetables in the UAE.',
     image: '/images/terreau-substrat.webp',
     imageAlt: 'Terreau Substrat 50 L universal potting soil bag',
     summary:
@@ -109,6 +115,8 @@ export const productsEn: Product[] = [
   {
     slug: 'coco-peat',
     name: 'Coco Peat',
+    metaTitle: 'Low EC Coco Peat Supplier in Dubai, UAE',
+    metaDesc: 'Low EC, sieved and destoned coco peat made from coconut husk pith. Holds water, lets roots breathe and is low in salt. Supplied in Dubai by Megacorp Agro.',
     image: '/images/coco-peat.webp',
     imageAlt: 'A compressed block of coco peat with loose coco peat beside it',
     summary:

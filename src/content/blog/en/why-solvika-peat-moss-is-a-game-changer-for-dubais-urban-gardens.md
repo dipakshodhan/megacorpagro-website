@@ -1,6 +1,6 @@
 ---
 title: "Why Solvika Peat Moss is a Game-Changer for Dubai’s Urban Gardens!"
-description: "In the bustling urban landscapes of Dubai, finding the right elements to ensure your garden thrives can be a challenge. Enter Solvika Peat Moss, your…"
+description: "Why Solvika Peat Moss suits Dubai's urban gardens, balconies and rooftops: water retention, aeration and steady root growth."
 date: "2024-04-30"
 image: "/images/blog/solvika-peat-moss-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

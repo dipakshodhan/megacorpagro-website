@@ -1,6 +1,6 @@
 ---
 title: "The Environmental Impact of Peat Moss: A Closer Look for UAE Gardens"
-description: "When we think of gardening in the UAE, the challenge of creating lush green spaces in an arid environment often comes to mind. Peat moss has traditionally…"
+description: "The environmental impact of peat moss explained for UAE gardeners, with practical ways to use it responsibly and alternatives to consider."
 date: "2024-09-01"
 image: "/images/blog/the-environmental-impact-of-peat-moss-a-closer-look-for-uae-gardens-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

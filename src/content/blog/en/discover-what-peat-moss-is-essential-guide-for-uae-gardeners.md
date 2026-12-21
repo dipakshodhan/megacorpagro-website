@@ -1,6 +1,6 @@
 ---
 title: "Discover What Peat Moss Is: Essential Guide for UAE Gardeners"
-description: "Gardening in Dubai can be challenging, but understanding the right soil amendments can make a world of difference. One such amendment is peat moss. In…"
+description: "What peat moss is, where it comes from and how UAE gardeners use it to improve sandy soil, hold water and grow healthier plants."
 date: "2024-06-01"
 image: "/images/blog/what-is-peat-moss-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

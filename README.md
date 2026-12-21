@@ -33,4 +33,4 @@ The form posts to [FormSubmit](https://formsubmit.co), which emails each message
 
 ## Old links
 
-Old WordPress addresses (`/index.php/...`) redirect to the new pages, both as redirect pages (any host) and as 301 rules in `public/.htaccess` (Hostinger/Apache).
+Old WordPress addresses (`/index.php/...`) redirect to the new pages with 301 rules in `public/.htaccess` (Hostinger/Apache).

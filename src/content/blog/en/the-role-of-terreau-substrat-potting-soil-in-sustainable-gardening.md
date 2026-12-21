@@ -1,6 +1,6 @@
 ---
 title: "The Role of Terreau Substrat Potting Soil in Sustainable Gardening!"
-description: "In the heart of Dubai’s urban landscape, where the sun reigns supreme, the challenge of maintaining lush, vibrant gardens is met with innovation and…"
+description: "How Terreau Substrat potting soil supports sustainable gardening in Dubai by saving water and keeping plants healthy for longer."
 date: "2023-07-31"
 image: "/images/blog/roleofhollandpottingsoilinsustainablegardeningblogpost.webp"
 categories: ["Potting Soil", "Terreau Substrat"]

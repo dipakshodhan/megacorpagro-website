@@ -1,6 +1,6 @@
 ---
 title: "Improve Your Soil with Peat Moss"
-description: "Gardening in Dubai can be challenging due to the arid climate. However, peat moss is an excellent solution to enhance your soil’s quality. In this blog…"
+description: "How peat moss improves sandy UAE soil: better structure, water retention and aeration, and how much to mix in for beds and pots."
 date: "2024-06-22"
 image: "/images/blog/improve-your-soil-with-peat-moss-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

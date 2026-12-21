@@ -1,6 +1,6 @@
 ---
 title: "The Ultimate Soil Guide: What Every Dubai Gardener Needs to Know!"
-description: "Dubai’s unique climate demands just the right touch when it comes to gardening, particularly in choosing the right soil. Whether you’re nurturing exotic…"
+description: "A soil guide for Dubai gardeners: peat moss, coco peat and potting soil compared, and which to use for pots, beds and lawns."
 date: "2024-04-23"
 image: "/images/blog/the-ultimate-soil-guide-what-every-dubai-gardener-needs-to-know.webp"
 categories: ["Potting Soil", "Terreau Substrat"]

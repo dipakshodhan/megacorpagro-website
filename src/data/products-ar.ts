@@ -5,6 +5,8 @@ export const productsAr: Product[] = [
   {
     slug: 'solvika-peat-moss',
     name: 'بيت موس سولفيكا',
+    metaTitle: 'مورد بيت موس سولفيكا في دبي والإمارات',
+    metaDesc: 'بيت موس سولفيكا من طحالب السفاغنوم: يحسّن بنية التربة ويحتفظ بالماء ويدعم نمو الجذور. من ميغاكورب أغرو في دبي والإمارات.',
     image: '/images/solvika-peat-moss.webp',
     imageAlt: 'كيس بيت موس سولفيكا داخل دفيئة زراعية',
     summary:
@@ -43,6 +45,8 @@ export const productsAr: Product[] = [
   {
     slug: 'terreau-substrat',
     name: 'تيرو سبستريت',
+    metaTitle: 'تربة تيرو سبستريت الزراعية في دبي والإمارات',
+    metaDesc: 'تربة تيرو سبستريت من بيت السفاغنوم العضوي 100%، متوازنة في الحموضة والرطوبة والعناصر الغذائية. للأزهار والأعشاب والخضروات في الإمارات.',
     image: '/images/terreau-substrat.webp',
     imageAlt: 'كيس تيرو سبستريت تربة زراعية عالمية سعة 50 لترًا',
     summary:
@@ -78,6 +82,8 @@ export const productsAr: Product[] = [
   {
     slug: 'coco-peat',
     name: 'كوكو بيت',
+    metaTitle: 'مورد كوكو بيت منخفض الملوحة في دبي والإمارات',
+    metaDesc: 'كوكو بيت منخفض الملوحة، منخول وخالٍ من الحجارة، من لب قشر جوز الهند. يحتفظ بالماء ويسمح للجذور بالتنفس. من ميغاكورب أغرو في دبي.',
     image: '/images/coco-peat.webp',
     imageAlt: 'قالب مضغوط من الكوكو بيت وبجانبه كوكو بيت مفكك',
     summary:

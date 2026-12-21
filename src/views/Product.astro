@@ -15,7 +15,7 @@ const jsonLd = {
   seller: { '@type': 'Organization', name: site.legalName },
 };
 ---
-<Base lang={lang} title={x.name} description={x.intro[0].slice(0, 155).replace(/\s\S*$/, '') + '…'} image={x.image} jsonLd={jsonLd}>
+<Base lang={lang} title={x.name} metaTitle={x.metaTitle} description={x.metaDesc} image={x.image} jsonLd={jsonLd}>
   <header class="page-head"><div class="wrap"><p class="kicker">{t.kicker}</p><h1>{x.name}</h1></div></header>
   <section>
     <div class="wrap detail-grid">

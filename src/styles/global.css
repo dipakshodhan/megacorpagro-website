@@ -90,7 +90,9 @@ section { padding-block: clamp(4rem, 9vw, 7.5rem); }
 /* Hero */
 .hero { padding-block: clamp(2.5rem, 6vw, 5rem) clamp(3rem, 7vw, 6rem); background: var(--mist); }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
-.hero h1 { margin-bottom: 1.5rem; }
+.hero h1.kicker { font-size: 1.1rem; line-height: 1.4; letter-spacing: 0; font-weight: 600; color: var(--leaf-deep); margin-bottom: 0.4rem; }
+.display-title { font-family: var(--display); color: var(--harbour); font-size: clamp(2.5rem, 6vw, 4.75rem); font-weight: 750; line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 1.5rem; }
+[lang='ar'] .display-title { letter-spacing: 0; line-height: 1.35; }
 .hero .lead { margin-bottom: 2rem; }
 .hero-photo { border-radius: var(--leaf-shape); aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
 .hero-phone { font-family: var(--display); font-weight: 600; color: var(--harbour); text-decoration: none; font-size: 1.15rem; }

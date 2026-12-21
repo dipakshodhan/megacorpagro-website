@@ -1,6 +1,6 @@
 ---
 title: "The Benefits of Using Peat Moss"
-description: "Gardening in Dubai’s harsh climate can be challenging. However, with the right tools and materials, it becomes a rewarding endeavor. One such material…"
+description: "The main benefits of peat moss for gardens in Dubai: water retention, aeration, better soil structure and stronger root growth."
 date: "2024-06-18"
 image: "/images/blog/the-benefits-of-using-peat-moss-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

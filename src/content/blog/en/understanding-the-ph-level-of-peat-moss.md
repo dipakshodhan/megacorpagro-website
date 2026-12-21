@@ -1,6 +1,6 @@
 ---
 title: "Understanding the pH Level of Peat Moss"
-description: "Gardening in Dubai’s unique climate presents its own set of challenges. One key element to consider is the pH level of peat moss, which plays a crucial…"
+description: "Peat moss pH explained: why it is acidic, which plants like it, and how Dubai gardeners can adjust it with lime for other plants."
 date: "2024-07-25"
 image: "/images/blog/understanding-the-ph-level-of-peat-moss-blog-post-image.webp"
 categories: ["Peat Moss", "Solvika Peat Moss"]

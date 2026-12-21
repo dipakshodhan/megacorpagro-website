@@ -1,6 +1,6 @@
 ---
-title: "Discover What Coco Peat Is"
-description: "In the bustling city of Dubai, where urban landscapes thrive amidst the desert, finding the perfect soil amendment for your garden can be challenging.…"
+title: "What Is Coco Peat? A Guide for UAE Gardeners"
+description: "What coco peat is, how it is made from coconut husk, and why it holds water and air so well for gardens and pots in Dubai."
 date: "2024-06-01"
 image: "/images/blog/what-is-coco-peat-blog-post-image.webp"
 categories: ["Coco Peat"]

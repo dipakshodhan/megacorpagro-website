@@ -12,15 +12,15 @@ const t = strings[lang].home;
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="kicker">{t.kicker}</p>
-        <h1>{t.h1}</h1>
+        <h1 class="kicker">{t.h1}</h1>
+        <p class="display-title">{t.slogan}</p>
         <p class="lead">{t.intro}</p>
         <div class="actions">
           <a class="btn" href={p(lang, '/contact-us/')}>{strings[lang].nav.quote}</a>
           <a class="hero-phone" href={site.phoneHref} dir="ltr">{site.phone}</a>
         </div>
       </div>
-      <img class="hero-photo" src="/images/greenhouse-path.webp" alt="" width="1280" height="960" fetchpriority="high" />
+      <img class="hero-photo" src="/images/greenhouse-path.webp" alt={t.heroAlt} width="1280" height="960" fetchpriority="high" />
     </div>
   </section>
 
@@ -35,7 +35,7 @@ const t = strings[lang].home;
 
   <section>
     <div class="wrap split">
-      <img src="/images/bird-of-paradise.webp" alt="" width="1280" height="853" loading="lazy" />
+      <img src="/images/bird-of-paradise.webp" alt={t.bandAlt} width="1280" height="853" loading="lazy" />
       <div>
         <p class="kicker">{t.aboutKicker}</p>
         <h2>{t.aboutH2}</h2>

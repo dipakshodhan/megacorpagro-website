@@ -1,6 +1,6 @@
 ---
 title: "The Green Thumb’s Guide to Water-Efficient Gardening in the UAE!"
-description: "In the arid climate of the UAE, water conservation in gardening isn’t just advisable; it’s essential. But don’t worry, achieving a lush garden while…"
+description: "Water-saving gardening in the UAE: soil choices like peat moss and coco peat, mulching, smart watering and plants that need less water."
 date: "2024-04-23"
 image: "/images/blog/the-green-thumbs-guide-to-water-efficient-gardening-in-the-uae.webp"
 categories: ["Coco Peat", "Peat Moss", "Potting Soil", "Solvika Peat Moss", "Terreau Substrat"]
