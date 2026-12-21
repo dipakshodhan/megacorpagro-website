@@ -1,13 +1,15 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-interface Props { post: CollectionEntry<'blog'> }
-const { post } = Astro.props;
-const minutes = Math.max(1, Math.round((post.body ?? '').split(/\s+/).length / 220));
+import { strings, p, type Lang } from '../data/strings';
+interface Props { post: CollectionEntry<'blog'>; lang: Lang; showDate?: boolean }
+const { post, lang, showDate = false } = Astro.props;
+const slug = post.id.replace(/^(en|ar)\//, '');
 ---
-<li class="post-card" data-cats={post.data.categories.join('|')}>
-  <a href={`/blog/${post.id}/`}>
+<li class="post-card">
+  <a href={p(lang, `/blog/${slug}/`)}>
     <img src={post.data.image} alt="" width="1280" height="720" loading="lazy" />
-    <p class="meta">{post.data.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}, {minutes} min read</p>
+    {showDate && <p class="meta">{post.data.date.toLocaleDateString(strings[lang].locale, { day: 'numeric', month: 'long', year: 'numeric' })}</p>}
     <h3>{post.data.title}</h3>
+    <p>{post.data.description}</p>
   </a>
 </li>

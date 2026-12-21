@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Contact from '../components/Contact.astro';
+import { site, type Product } from '../data/site';
+import { strings, type Lang } from '../data/strings';
+interface Props { lang: Lang; product: Product }
+const { lang, product: x } = Astro.props;
+const t = strings[lang].product;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: x.name,
+  image: new URL(x.image, site.url).href,
+  description: x.intro[0],
+  seller: { '@type': 'Organization', name: site.legalName },
+};
+---
+<Base lang={lang} title={x.name} description={x.intro[0].slice(0, 155).replace(/\s\S*$/, '') + '…'} image={x.image} jsonLd={jsonLd}>
+  <header class="page-head"><div class="wrap"><p class="kicker">{t.kicker}</p><h1>{x.name}</h1></div></header>
+  <section>
+    <div class="wrap detail-grid">
+      <div class="detail-body">
+        {x.intro.map((b, i) => <p class={i === 0 ? 'lead' : undefined}>{b}</p>)}
+        {x.benefits.length > 0 && (<><h2>{x.benefitsTitle}</h2>{x.benefits.map((b) => <p>{b}</p>)}</>)}
+        <h2>{x.featuresTitle}</h2>
+        <div class="features">{x.features.map((f) => <div><h3>{f.title}</h3><p>{f.text}</p></div>)}</div>
+        <h2>{t.steps}</h2>
+        <ol class="steps">{x.steps.map((s) => <li><div><strong>{s.title}</strong>{s.text}</div></li>)}</ol>
+        {x.closing && <p class="lead">{x.closing}</p>}
+      </div>
+      <aside class="spec-card"><img src={x.image} alt={x.imageAlt} width="900" height="900" /></aside>
+    </div>
+  </section>
+  <Contact lang={lang} />
+</Base>

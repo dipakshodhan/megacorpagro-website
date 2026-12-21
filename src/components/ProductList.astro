@@ -1,0 +1,19 @@
+---
+import { strings, products, p, type Lang } from '../data/strings';
+interface Props { lang: Lang; full?: boolean }
+const { lang, full = false } = Astro.props;
+---
+<div class="product-rows">
+  {products[lang].map((x) => (
+    <article class="product-row">
+      <a class="product-photo" href={p(lang, `/${x.slug}/`)} tabindex="-1">
+        <img src={x.image} alt={x.imageAlt} width="900" height="900" loading="lazy" />
+      </a>
+      <div>
+        <h3>{x.name}</h3>
+        {full ? x.overview.map((t) => <p>{t}</p>) : <p>{x.summary}</p>}
+        <a class="btn" href={p(lang, `/${x.slug}/`)}>{strings[lang].readMore}</a>
+      </div>
+    </article>
+  ))}
+</div>

@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Contact from '../components/Contact.astro';
+import ProductList from '../components/ProductList.astro';
+import { strings, type Lang } from '../data/strings';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = strings[lang].productsPage;
+---
+<Base lang={lang} title={t.h1} description={t.desc}>
+  <header class="page-head"><div class="wrap"><p class="kicker">{t.kicker}</p><h1>{t.h1}</h1></div></header>
+  <section class="peat-band"><div class="wrap"><ProductList lang={lang} full /></div></section>
+  <Contact lang={lang} />
+</Base>

@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { strings, p, type Lang } from '../data/strings';
+interface Props { lang: Lang; kind: 'thanks' | 'notFound' }
+const { lang, kind } = Astro.props;
+const t = strings[lang][kind];
+---
+<Base lang={lang} title={t.title} description={t.title}>
+  <section>
+    <div class="wrap narrow">
+      <h1>{t.h1}</h1>
+      {'lead' in t && <p class="lead">{t.lead}</p>}
+      <a class="btn" href={p(lang, '/')}>{t.back}</a>
+    </div>
+  </section>
+</Base>

@@ -4,8 +4,6 @@ export const site = {
   url: 'https://megacorpagro.com',
   phone: '+971 4 232 6965',
   phoneHref: 'tel:+97142326965',
-  // Set a WhatsApp number in international format without "+" (e.g. '9715XXXXXXXX') to show the WhatsApp button.
-  whatsapp: '',
   email: 'info@megacorpagro.com',
   address: 'Office No. 207, Aladdin Container Company, Ras Al Khor, Dubai',
   poBox: '89786',
@@ -22,27 +20,26 @@ export type Product = {
   name: string;
   image: string;
   imageAlt: string;
-  tagline: string;
   summary: string; // card text used on home and products pages
   overview: string[]; // products page paragraphs
   intro: string[];
   benefitsTitle: string;
+  featuresTitle: string;
   benefits: string[];
   features: Step[];
   steps: Step[];
   closing?: string;
-  specs: [string, string][];
 };
 
-export const products: Product[] = [
+export const productsEn: Product[] = [
   {
     slug: 'solvika-peat-moss',
     name: 'Solvika Peat Moss',
     image: '/images/solvika-peat-moss.webp',
     imageAlt: 'A bale of Solvika Peat Moss in a greenhouse',
-    tagline: 'Lithuanian sphagnum peat for growers, landscapers and soil producers.',
+    // Same text as the live home page's Solvika card (it repeats the welcome paragraph there).
     summary:
-      'Embrace the magic of Solvika Peat Moss, a globally recognized, versatile growing medium. Our peat moss, derived from slightly decomposed sphagnum mosses, brings life to your garden, whether it’s a small indoor setting or a vast outdoor landscape.',
+      'Welcome to a place where your plants can grow as tall and strong as your dreams. At Megacorp Agro, we’re committed to bringing you high-quality agricultural, horticultural, and landscaping inputs that fuel your passion for gardening and make your green dreams a reality.',
     overview: [
       'Embrace the magic of Solvika Peat Moss, a globally recognized, versatile growing medium. Our peat moss, derived from slightly decomposed sphagnum mosses, brings life to your garden, whether it’s a small indoor setting or a vast outdoor landscape.',
       'As the authorized UAE distributors for Solvika Peat Moss from Lithuania, we cater to the needs of professional growers, landscape companies, farmers, and local soil producers. Available in bags of 50, 70, 200, 300, and 340 litres, Solvika Peat Moss is your reliable partner in nurturing a vibrant, thriving garden that mirrors the beauty of your dreams.',
@@ -51,6 +48,7 @@ export const products: Product[] = [
       'Discover the secret to thriving plants with Solvika Peat Moss. Sourced from the purest bogs and swamps, our peat moss is a treasure trove of partially decomposed plant material, rich in essential nutrients. This organic wonder is your ultimate tool to create a nurturing environment for all types of plants, providing them with the care and nourishment they need to grow strong and healthy.',
     ],
     benefitsTitle: 'Benefits',
+    featuresTitle: 'Features',
     benefits: [
       'Peat moss, a remarkable soil conditioner, is a must-have for anyone looking to breathe new life into their plants. Its moisture-retaining properties are unparalleled, ensuring your plants stay hydrated, even in dry spells. This high absorbency also means it is perfect for plants that crave a moist environment, while its porosity ensures vital air circulation for roots.',
       'The peat moss’s slightly acidic nature is especially beneficial for plants that favor such conditions, allowing them to flourish as never before. It’s a natural choice for growers who want more control over the nutrient levels in their soil, as it provides a stable growing environment without an excess of nutrients.',
@@ -72,21 +70,12 @@ export const products: Product[] = [
     ],
     closing:
       'Experience the magic of Solvika Peat Moss and watch as your plants flourish in their new, nutrient-rich home. Bring the power of nature to your garden with Solvika Peat Moss!',
-    specs: [
-      ['Origin', 'Lithuania (authorized UAE distributor)'],
-      ['Material', 'Slightly decomposed sphagnum moss'],
-      ['Types', 'Lithuanian White, Lithuanian Black, 50% White + 50% Black'],
-      ['pH', '3.5 – 4.5'],
-      ['Pack sizes', '50, 70, 200, 300 and 340 litres'],
-      ['For', 'Professional growers, landscape companies, farmers, soil producers'],
-    ],
   },
   {
     slug: 'terreau-substrat',
     name: 'Terreau Substrat',
     image: '/images/terreau-substrat.webp',
     imageAlt: 'Terreau Substrat 50 L universal potting soil bag',
-    tagline: 'Ready-to-use potting soil made with 100% organic sphagnum peat.',
     summary:
       'Give your plants the home they deserve with our Terreau Substrat. Composed of high-end raw materials, it provides the perfect aeration and moisture ratio for your plant’s root system. It’s not just soil—it’s a foundation for growth.',
     overview: [
@@ -98,6 +87,7 @@ export const products: Product[] = [
       'Choosing Terreau Substrat means investing in your garden’s future, ensuring your plants have the best foundation to thrive, bloom, and yield abundantly. Witness your garden transform with Terreau Substrat, where quality meets consistency for unparalleled gardening success.',
     ],
     benefitsTitle: '',
+    featuresTitle: 'Key Benefits & Features',
     benefits: [],
     features: [
       { title: 'High-Quality Composition', text: 'Made exclusively with 100% Organic Sphagnum Peat for superior quality.' },
@@ -115,20 +105,12 @@ export const products: Product[] = [
       { title: 'Fertilizing', text: 'Terreau Substrat comes with starter fertilizer already added. Monitor plant growth and apply subsequent fertilization as required by the type of plants you are growing.' },
       { title: 'Monitoring', text: 'Keep an eye on the plants for any signs of over-watering or under-watering and adjust your care routine accordingly.' },
     ],
-    specs: [
-      ['Material', '100% organic sphagnum peat'],
-      ['Fertilizer', 'Starter fertilizer added'],
-      ['Standard', 'Meets European Union quality standards'],
-      ['Pack size', '50 litres'],
-      ['For', 'Seedlings, flowers, vegetables, herbs, fruit plants and trees'],
-    ],
   },
   {
     slug: 'coco-peat',
     name: 'Coco Peat',
     image: '/images/coco-peat.webp',
     imageAlt: 'A compressed block of coco peat with loose coco peat beside it',
-    tagline: 'Low EC, sieved and destoned coir pith from India.',
     summary:
       'From commercial gardens to cozy domestic greenhouses, our Coco Peat has found a place in every gardener’s heart. Coir pith, the main ingredient of Coco Peat, brings the essence of tropical coasts to your backyard, allowing your plants to bask in its rich nutrients.',
     overview: [
@@ -140,6 +122,7 @@ export const products: Product[] = [
       'Experience the difference with our premium Low EC Coco Peat. This high-quality substrate is sieved and destoned, providing the ultimate growing medium for your plants. The fibrous structure of Coco Peat allows for exceptional water retention, air circulation, and the ability to release water efficiently to your plant’s root system. Made from the pith found in coconut husks, our Coco Peat is eco-friendly, sustainable, and an excellent peat moss alternative.',
     ],
     benefitsTitle: 'Benefits',
+    featuresTitle: 'Features',
     benefits: [
       'LOW EC Sieved and Destoned Coco Peat introduces a new level of care and nourishment to your gardening practices. The reduction in salt levels makes it an ideal choice for plants, gently nurturing them without the risk of salt damage. This coco peat, free from stones and other debris, provides a clean, unobstructed space for your plants to grow, ensuring they have the smooth start they need to thrive. The excellent water retention abilities of coco peat reduce the need for frequent watering, making your gardening more efficient, while its unique structure promotes improved aeration, leading to healthier roots and bountiful plants.',
     ],
@@ -157,12 +140,5 @@ export const products: Product[] = [
     ],
     closing:
       'Experience the joy of gardening with our LOW EC Sieved and Destoned Coco Peat, your partner in creating a garden that radiates life and beauty.',
-    specs: [
-      ['Origin', 'India (manufacturing partner)'],
-      ['Material', 'Coir pith from coconut husks'],
-      ['Grade', 'Low EC, sieved and destoned'],
-      ['Formats', '5 kg blocks, 650 g briquettes, slabs'],
-      ['For', 'Commercial landscapes, greenhouses, vegetables, bonsai, garden plants'],
-    ],
   },
 ];

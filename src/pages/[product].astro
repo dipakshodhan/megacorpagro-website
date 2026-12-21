@@ -1,47 +1,8 @@
 ---
-import Base from '../layouts/Base.astro';
-import Contact from '../components/Contact.astro';
-import { products, site, type Product } from '../data/site';
+import View from '../views/Product.astro';
+import { products } from '../data/strings';
 export function getStaticPaths() {
-  return products.map((p) => ({ params: { product: p.slug }, props: { p } }));
+  return products.en.map((product) => ({ params: { product: product.slug }, props: { product } }));
 }
-const { p } = Astro.props as { p: Product };
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Product',
-  name: p.name,
-  image: new URL(p.image, site.url).href,
-  description: p.intro[0],
-  brand: { '@type': 'Brand', name: p.name.split(' ')[0] },
-  seller: { '@type': 'Organization', name: site.legalName },
-};
 ---
-<Base title={p.name} description={p.intro[0].slice(0, 155).replace(/\s\S*$/, '') + '…'} image={p.image} jsonLd={jsonLd}>
-  <header class="page-head">
-    <div class="wrap">
-      <p class="crumbs"><a href="/">Home</a> / <a href="/our-products/">Our products</a> / {p.name}</p>
-      <h1>{p.name}</h1>
-      <p>{p.tagline}</p>
-    </div>
-  </header>
-  <section>
-    <div class="wrap detail-grid">
-      <div class="detail-body">
-        {p.intro.map((t, i) => <p class={i === 0 ? 'lead' : undefined}>{t}</p>)}
-        {p.benefits.length > 0 && (<><h2>{p.benefitsTitle}</h2>{p.benefits.map((t) => <p>{t}</p>)}</>)}
-        <h2>{p.benefits.length ? 'Features' : 'Key benefits & features'}</h2>
-        <div class="features">{p.features.map((f) => <div><h3>{f.title}</h3><p>{f.text}</p></div>)}</div>
-        <h2>Instructions for use</h2>
-        <ol class="steps">{p.steps.map((s) => <li><div><strong>{s.title}</strong>{s.text}</div></li>)}</ol>
-        {p.closing && <p class="lead">{p.closing}</p>}
-      </div>
-      <aside class="spec-card" aria-label={`${p.name} at a glance`}>
-        <img src={p.image} alt={p.imageAlt} width="900" height="900" />
-        <h2>At a glance</h2>
-        <dl>{p.specs.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}</dl>
-        <a class="btn" href="#quote">Request a quote</a>
-      </aside>
-    </div>
-  </section>
-  <Contact product={p.name} heading={`Ask about ${p.name}`} />
-</Base>
+<View lang="en" product={Astro.props.product} />

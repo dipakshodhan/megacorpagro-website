@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import Contact from '../components/Contact.astro';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { site } from '../data/site';
+import { strings, type Lang } from '../data/strings';
+interface Props { lang: Lang; post: CollectionEntry<'blog'> }
+const { lang, post } = Astro.props;
+const t = strings[lang].blog;
+const { Content } = await render(post);
+const d = post.data;
+const posts = await getCollection('blog', (e) => e.id.startsWith(`${lang}/`) && e.id !== post.id);
+const shared = (x: CollectionEntry<'blog'>) => x.data.categories.filter((c) => d.categories.includes(c)).length;
+// Same idea as the old site's "Related Posts": others in the same categories, newest first.
+const related = posts.sort((a, b) => shared(b) - shared(a) || +b.data.date - +a.data.date).slice(0, 3);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: d.title,
+  description: d.description,
+  image: new URL(d.image, site.url).href,
+  datePublished: d.date.toISOString(),
+  inLanguage: lang,
+  author: { '@type': 'Person', name: 'Dipak' },
+  publisher: { '@type': 'Organization', name: site.legalName, logo: { '@type': 'ImageObject', url: `${site.url}/images/logo.png` } },
+};
+---
+<Base lang={lang} title={d.title} description={d.description} image={d.image} type="article" jsonLd={jsonLd}>
+  <header class="page-head article-head">
+    <div class="wrap article-wrap">
+      <h1>{d.title}</h1>
+      <p class="post-meta">{d.categories.join(lang === 'ar' ? '، ' : ', ')} / {t.by} Dipak</p>
+    </div>
+  </header>
+  <div class="wrap article-wrap"><img class="article-hero" src={d.image} alt="" width="1280" height="720" /></div>
+  <article class="wrap prose"><Content /></article>
+  <section>
+    <div class="wrap">
+      <h2>{t.related}</h2>
+      <ul class="post-grid">{related.map((x) => <PostCard post={x} lang={lang} showDate />)}</ul>
+    </div>
+  </section>
+  <Contact lang={lang} />
+</Base>

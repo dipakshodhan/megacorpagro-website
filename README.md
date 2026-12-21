@@ -6,13 +6,18 @@ The Megacorp Agro website, built with [Astro](https://astro.build) as a fast sta
 
 | What | Where |
 | --- | --- |
-| Phone, email, address, social links, WhatsApp number | `src/data/site.ts` |
-| Product text, specs and pack sizes | `src/data/site.ts` (`products`) |
-| Stores on the Store Locator page | `src/data/stores.ts` |
-| Blog posts | `src/content/blog/*.md` (add a new `.md` file to publish a post) |
+| Phone, email, address, social links | `src/data/site.ts` |
+| English product text | `src/data/site.ts` (`productsEn`) |
+| Arabic product text | `src/data/products-ar.ts` |
+| All other page text, English and Arabic | `src/data/strings.ts` |
+| Blog posts | `src/content/blog/en/*.md` and `src/content/blog/ar/*.md` (same file name in both) |
 | Images | `public/images/` |
-| Page layouts | `src/pages/` |
+| Page layouts (shared by both languages) | `src/views/` |
 | Colours and fonts | `src/styles/global.css` |
+
+## Languages
+
+English pages live at `/`, Arabic (right-to-left) at `/ar/`. Every page has a language switch in the header.
 
 ## Run locally
 

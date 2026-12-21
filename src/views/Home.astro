@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import Contact from '../components/Contact.astro';
+import ProductList from '../components/ProductList.astro';
+import { site } from '../data/site';
+import { strings, p, type Lang } from '../data/strings';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = strings[lang].home;
+---
+<Base lang={lang} description={t.desc}>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">{t.kicker}</p>
+        <h1>{t.h1}</h1>
+        <p class="lead">{t.intro}</p>
+        <div class="actions">
+          <a class="btn" href={p(lang, '/contact-us/')}>{strings[lang].nav.quote}</a>
+          <a class="hero-phone" href={site.phoneHref} dir="ltr">{site.phone}</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="/images/greenhouse-path.webp" alt="" width="1280" height="960" fetchpriority="high" />
+    </div>
+  </section>
+
+  <section class="peat-band">
+    <div class="wrap">
+      <p class="kicker">{t.productsKicker}</p>
+      <h2>{t.productsH2}</h2>
+      <ProductList lang={lang} />
+      <p class="band-foot"><a class="btn btn-ghost" href={p(lang, '/our-products/')}>{t.viewProducts}</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <img src="/images/bird-of-paradise.webp" alt="" width="1280" height="853" loading="lazy" />
+      <div>
+        <p class="kicker">{t.aboutKicker}</p>
+        <h2>{t.aboutH2}</h2>
+        <p>{t.about}</p>
+        <a class="btn" href={p(lang, '/about-us/')}>{strings[lang].readMore}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight-top">
+    <div class="wrap">
+      <div class="narrow">
+        <p class="kicker">{t.whyKicker}</p>
+        <h2>{t.whyH2}</h2>
+        <p class="lead">{t.why}</p>
+      </div>
+      <div class="reasons">{t.reasons.map(([h, b]) => <div><h3>{h}</h3><p>{b}</p></div>)}</div>
+    </div>
+  </section>
+
+  <Contact lang={lang} />
+</Base>
